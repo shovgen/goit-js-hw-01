@@ -1,10 +1,11 @@
 function getElementWidth(content, padding, border)
 
 {
-
-
+ const contentNum = Number.parseFloat(content);
+  const paddingNum = Number.parseFloat(padding);
+    const borderNum = Number.parseFloat(border);
     
-    const totalWidth = content + 2 * padding + 2 * border ;
+    const totalWidth = contentNum + 2 * paddingNum + 2 * borderNum;
     return totalWidth;
 }
 
